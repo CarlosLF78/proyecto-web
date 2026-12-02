@@ -7,27 +7,83 @@
 </head>
 <body>
 
-    <h1>Bienvenido/a a mi sitio web</h1>
+    <header>
+        <h1>Bienvenido/a a mi sitio web</h1>
+        <p>Este es un proyecto para aprender Git y GitHub.</p>
+    </header>
 
-    <p>Este es un proyecto para aprender Git y GitHub.</p>
-
+    <!-- MEJORA 1: MENU DE NAVEGACION -->
     <nav>
         <h2>Menú de navegación</h2>
         <ul>
             <li><a href="#sobre-mi">Sobre el proyecto</a></li>
+            <li><a href="#tabla">Información del proyecto</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
     </nav>
 
-    <section id="sobre-mi">
-        <h2>Sobre el proyecto</h2>
-        <p>Esta página web forma parte de una práctica de Git y GitHub.</p>
-    </section>
+    <main>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Gracias por visitar mi sitio web.</p>
-    </section>
+        <section id="sobre-mi">
+            <h2>Sobre el proyecto</h2>
+            <p>
+                Esta página web forma parte de una práctica
+                de Git y GitHub.
+            </p>
+            <p>
+                El objetivo es aprender a crear repositorios,
+                trabajar en ramas y gestionar cambios mediante
+                Pull Requests.
+            </p>
+        </section>
+
+        <!-- MEJORA 2: TABLA DE INFORMACION -->
+        <section id="tabla">
+            <h2>Información del proyecto</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Elemento</th>
+                        <th>Descripción</th>
+                        <th>Función</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Lenguaje de marcado</td>
+                        <td>Crear páginas web</td>
+                    </tr>
+
+                    <tr>
+                        <td>Git</td>
+                        <td>Sistema de control de versiones</td>
+                        <td>Controlar los cambios del proyecto</td>
+                    </tr>
+
+                    <tr>
+                        <td>GitHub</td>
+                        <td>Plataforma online</td>
+                        <td>Guardar y compartir repositorios</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>
+                Gracias por visitar mi sitio web.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto realizado para aprender Git y GitHub.</p>
+    </footer>
 
 </body>
 </html>
